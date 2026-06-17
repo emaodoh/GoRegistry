@@ -91,7 +91,8 @@ func main() {
 	var b strings.Builder
 	for names, age := range userRegistry {
 		num := strconv.Itoa(age)
-		b.WriteString(names + "," + num)
+		data := names + "," + num
+		b.WriteString(data)
 		b.WriteString("\n")
 	}
 
